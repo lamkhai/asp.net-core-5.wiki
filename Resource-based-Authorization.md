@@ -1,1 +1,1 @@
-.
+## Challenge and forbid with an operational resource handler
