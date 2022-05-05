@@ -19,6 +19,7 @@ Many thanks.
     - #### [Policy Schemes](https://github.com/lamkhai/asp.net-core-5/wiki/Policy-Schemes)
 
   - #### [Authorization](https://github.com/lamkhai/asp.net-core-5/wiki/Authorization)
+    - #### [Resource-based Authorization](https://github.com/lamkhai/asp.net-core-5/wiki/Resource-based-Authorization)
     - #### [Limit Identity by Scheme](https://github.com/lamkhai/asp.net-core-5/wiki/Limit-Identity-by-Scheme)
 
   - #### [Data Protection](https://github.com/lamkhai/asp.net-core-5/wiki/Data-Protection)
