@@ -15,6 +15,7 @@ Many thanks.
       - #### [Google Authentication](https://github.com/lamkhai/asp.net-core-5/wiki/Google-Authentication)
       - #### [Facebook Authentication](https://github.com/lamkhai/asp.net-core-5/wiki/Facebook-Authentication)
       - #### [Microsoft Authentication](https://github.com/lamkhai/asp.net-core-5/wiki/Microsoft-Authentication)
+      - #### [Twitter Authentication](https://github.com/lamkhai/asp.net-core-5/wiki/Twitter-Authentication)
     - #### [Policy Schemes](https://github.com/lamkhai/asp.net-core-5/wiki/Policy-Schemes)
 
   - #### [Authorization](https://github.com/lamkhai/asp.net-core-5/wiki/Authorization)
