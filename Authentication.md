@@ -1,10 +1,12 @@
-# Overview of ASP.NET Core authentication
+# Overview of ASP.NET Core Authentication
 
 ## Table of Contents
 
 - [Overview](#1-overview)
 - [In ConfigureServices](#2-in-configureservices)
 - [In Configure](#3-in-configure)
+- [Authentication Concepts](#4-authentication-concepts)
+  - [Authentication Scheme](#41-authentication-scheme)
 
 ## 1. Overview
 
@@ -39,3 +41,15 @@ The Authentication middleware is added in `Startup.Configure` by calling `UseAut
 - _**Before `UseEndpoints`, so that users are authenticated before accessing the endpoints.**_
 
 [>> Example](https://github.com/lamkhai/asp.net-core-5/commit/a5660fce89290da5dac0f01ad5c95f5f19072efd)
+
+## 4. Authentication Concepts
+
+Authentication is responsible for providing the `ClaimsPrincipal` for authorization to make permission decisions against. There are multiple authentication scheme approaches to select which authentication handler is responsible for generating the correct set of claims:
+- [Authentication scheme](#41-authentication-scheme)
+- The default authentication scheme, discussed in the next section.
+- Directly set `HttpContext.User`.
+
+There's no automatic probing of schemes. If the default scheme isn't specified, the scheme must be specified in the authorize attribute, otherwise, the following error is thrown:
+> InvalidOperationException: No authenticationScheme was specified, and there was no DefaultAuthenticateScheme found. The default schemes can be set using either AddAuthentication(string defaultScheme) or AddAuthentication(Action<AuthenticationOptions> configureOptions).
+
+### 4.1. Authentication Scheme
