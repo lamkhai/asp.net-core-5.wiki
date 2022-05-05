@@ -11,6 +11,7 @@ Many thanks.
 - ### [Security and Identity](https://github.com/lamkhai/asp.net-core-5/wiki/Security-and-Identity)
   - #### [Authentication](https://github.com/lamkhai/asp.net-core-5/wiki/Authentication)
   - #### [Authorization](https://github.com/lamkhai/asp.net-core-5/wiki/Authorization)
+    - #### [Limit Identity by Scheme](https://github.com/lamkhai/asp.net-core-5/wiki/Limit-Identity-by-Scheme)
   - #### [Data Protection](https://github.com/lamkhai/asp.net-core-5/wiki/Data-Protection)
   - #### Secrets Management:
     - #### [Safe Storage of App Secrets in Development](https://github.com/lamkhai/asp.net-core-5/wiki/Safe-Storage-of-App-Secrets-in-Development)
