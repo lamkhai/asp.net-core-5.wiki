@@ -2,6 +2,8 @@
 
 - ## [1.1. Authentication](https://github.com/lamkhai/asp.net-core-5/wiki/Authentication)
 
+  - ### [1.1.1. Policy Schemes](https://github.com/lamkhai/asp.net-core-5/wiki/Policy-Schemes)
+
 - ## [1.2. Authorization](https://github.com/lamkhai/asp.net-core-5/wiki/Authorization)
 
   - ### [1.2.1. Limit Identity by Scheme](https://github.com/lamkhai/asp.net-core-5/wiki/Limit-Identity-by-Scheme)
