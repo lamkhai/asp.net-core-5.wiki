@@ -14,7 +14,7 @@
 
 - ## [1.6. XSRF/CSRF Prevention](https://github.com/lamkhai/asp.net-core-5/wiki/XSRF-CSRF-Prevention)
 
-- ## [1.7. Open redirect attacks](https://github.com/lamkhai/asp.net-core-5/wiki/Open-redirect-attacks)
+- ## [1.7. Open Redirect Attacks](https://github.com/lamkhai/asp.net-core-5/wiki/Open-Redirect-Attacks)
 
 - ## [1.8. Cross-Site Scripting (XSS) attacks](https://github.com/lamkhai/asp.net-core-5/wiki/Cross-Site-Scripting-(XSS)-attacks)
 
