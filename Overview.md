@@ -20,7 +20,7 @@ These security features allow you to build robust and secure ASP.NET Core apps.
 
 ### Security features
 
-ASP.NET Core provides many tools and libraries to secure `ASP.NET Core apps`, such as:
+ASP.NET Core provides many tools and libraries to secure ASP.NET Core apps, such as:
 - Built-in identity providers
 - Third-party identity services, such as:
   - Facebook
