@@ -9,3 +9,5 @@ Many thanks.
 ## MS
 
 - ### [Security and Identity](https://github.com/lamkhai/asp.net-core-5/wiki/Security-and-Identity)
+  - #### [Authentication](https://github.com/lamkhai/asp.net-core-5/wiki/Authentication)
+  - #### [Authorization](https://github.com/lamkhai/asp.net-core-5/wiki/Authorization)
