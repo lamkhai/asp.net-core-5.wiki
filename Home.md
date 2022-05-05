@@ -38,6 +38,7 @@ Many thanks.
 
 - ## [OAuth 2.0](https://oauth.net/2)
 - ## [OIDC](https://openid.net/connect)
+- ## [Orchard Core](https://www.orchardcore.net)
 
 - ## [Security and Identity:](https://github.com/lamkhai/asp.net-core-5/wiki/Security-and-Identity)
   - [SQL injection attacks](https://docs.microsoft.com/en-us/ef/core/querying/raw-sql)
