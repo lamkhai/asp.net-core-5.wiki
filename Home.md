@@ -11,6 +11,7 @@ Many thanks.
 - ### [Security and Identity](https://github.com/lamkhai/asp.net-core-5/wiki/Security-and-Identity)
 
   - #### [Authentication](https://github.com/lamkhai/asp.net-core-5/wiki/Authentication)
+    - #### [External Provider Authentications](https://github.com/lamkhai/asp.net-core-5/wiki/External-Provider-Authentications)
     - #### [Policy Schemes](https://github.com/lamkhai/asp.net-core-5/wiki/Policy-Schemes)
 
   - #### [Authorization](https://github.com/lamkhai/asp.net-core-5/wiki/Authorization)
