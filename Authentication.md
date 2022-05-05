@@ -10,6 +10,7 @@
   - [Authentication Handler](#42-authentication-handler)
   - [`RemoteAuthenticationHandler<TOptions>` vs `AuthenticationHandler<TOptions>`](#43-remoteauthenticationhandlertoptions-vs-authenticationhandlertoptions)
   - [Authenticate](#44-authenticate)
+  - [Challenge](#45-challenge)
 
 ## 1. Overview
 
@@ -91,3 +92,11 @@ Based on the authentication scheme's configuration and the incoming request cont
 An authentication scheme's authenticate action is responsible for constructing the user's identity based on request context. It returns an `AuthenticateResult` indicating whether authentication was successful and, if so, the user's identity in an authentication ticket. See `AuthenticateAsync`. Authenticate examples include:
 - A cookie authentication scheme constructing the user's identity from cookies.
 - A JWT bearer scheme deserializing and validating a JWT bearer token to construct the user's identity.
+
+### 4.5. Challenge
+
+An authentication challenge is invoked by Authorization when an unauthenticated user requests an endpoint that requires authentication. An authentication challenge is issued, for example, when an anonymous user requests a restricted resource or follows a login link. Authorization invokes a challenge using the specified authentication scheme(s), or the default if none is specified. See `ChallengeAsync`. Authentication challenge examples include:
+- A cookie authentication scheme redirecting the user to a login page.
+- A JWT bearer scheme returning a 401 result with a `www-authenticate: bearer` header.
+
+A challenge action should let the user know what authentication mechanism to use to access the requested resource.
