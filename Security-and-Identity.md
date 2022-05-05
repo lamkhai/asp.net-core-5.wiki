@@ -1,7 +1,7 @@
 # ASP.NET Core security topics
 
 ASP.NET Core enables developers to configure and manage security. The following list provides links to security topics:
-- `Authentication`
+- [Authentication](https://github.com/lamkhai/asp.net-core-5/wiki/Authentication)
 - `Authorization`
 - `Data protection`
 - `HTTPS enforcement`
