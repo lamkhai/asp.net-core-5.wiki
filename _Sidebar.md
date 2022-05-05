@@ -4,6 +4,7 @@
 
   - ### [1.1.1. External Provider Authentications](https://github.com/lamkhai/asp.net-core-5/wiki/External-Provider-Authentications)
     - #### [1.1.1.1. Google Authentication](https://github.com/lamkhai/asp.net-core-5/wiki/Google-Authentication)
+    - #### [1.1.1.2. Facebook Authentication](https://github.com/lamkhai/asp.net-core-5/wiki/Facebook-Authentication)
   - ### [1.1.2. Policy Schemes](https://github.com/lamkhai/asp.net-core-5/wiki/Policy-Schemes)
 
 - ## [1.2. Authorization](https://github.com/lamkhai/asp.net-core-5/wiki/Authorization)
