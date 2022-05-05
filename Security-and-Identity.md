@@ -7,7 +7,7 @@ ASP.NET Core enables developers to configure and manage security. The following 
 - [HTTPS Enforcement](https://github.com/lamkhai/asp.net-core-5/wiki/Enforce-HTTPS)
 - [Safe storage of app secrets in development](https://github.com/lamkhai/asp.net-core-5/wiki/Safe-storage-of-app-secrets-in-development)
 - [XSRF/CSRF Prevention](https://github.com/lamkhai/asp.net-core-5/wiki/XSRF-CSRF-Prevention)
-- `Cross Origin Resource Sharing (CORS)`
+- [Cross Origin Resource Sharing (CORS)](https://github.com/lamkhai/asp.net-core-5/wiki/Enable-Cross-Origin-Requests-(CORS))
 - `Cross-Site Scripting (XSS) attacks`
 
 These security features allow you to build robust and secure ASP.NET Core apps.
