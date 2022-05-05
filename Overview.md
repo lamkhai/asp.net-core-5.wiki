@@ -1,4 +1,4 @@
-# Overview: ASP.NET Core security topics
+# ASP.NET Core security topics
 
 ASP.NET Core enables developers to configure and manage security. The following list provides links to security topics:
 - Authentication[^1]
