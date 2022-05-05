@@ -4,7 +4,7 @@ ASP.NET Core enables developers to configure and manage security. The following 
 - [Authentication](https://github.com/lamkhai/asp.net-core-5/wiki/Authentication)
 - [Authorization](https://github.com/lamkhai/asp.net-core-5/wiki/Authorization)
 - [Data Protection](https://github.com/lamkhai/asp.net-core-5/wiki/Data-Protection)
-- `HTTPS enforcement`
+- [HTTPS enforcement](https://github.com/lamkhai/asp.net-core-5/wiki/Enforce-HTTPS)
 - `Safe storage of app secrets in development`
 - `XSRF/CSRF prevention`
 - `Cross Origin Resource Sharing (CORS)`
