@@ -6,6 +6,7 @@
     - #### [1.1.1.1. Google Authentication](https://github.com/lamkhai/asp.net-core-5/wiki/Google-Authentication)
     - #### [1.1.1.2. Facebook Authentication](https://github.com/lamkhai/asp.net-core-5/wiki/Facebook-Authentication)
     - #### [1.1.1.3. Microsoft Authentication](https://github.com/lamkhai/asp.net-core-5/wiki/Microsoft-Authentication)
+    - #### [1.1.1.4. Twitter Authentication](https://github.com/lamkhai/asp.net-core-5/wiki/Twitter-Authentication)
   - ### [1.1.2. Policy Schemes](https://github.com/lamkhai/asp.net-core-5/wiki/Policy-Schemes)
 
 - ## [1.2. Authorization](https://github.com/lamkhai/asp.net-core-5/wiki/Authorization)
