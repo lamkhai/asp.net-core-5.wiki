@@ -7,6 +7,7 @@
 - [In Configure](#3-in-configure)
 - [Authentication Concepts](#4-authentication-concepts)
   - [Authentication Scheme](#41-authentication-scheme)
+  - [Authentication Handler](#42-authentication-handler)
 
 ## 1. Overview
 
@@ -63,3 +64,16 @@ An authentication scheme is a name that corresponds to:
 Schemes are useful as a mechanism for referring to the authentication, challenge, and forbid behaviors of the associated handler. For example, an authorization policy can use scheme names to specify which authentication scheme (or schemes) should be used to authenticate the user. When configuring authentication, it's common to specify the default authentication scheme. The default scheme is used unless a resource requests a specific scheme. It's also possible to:
 - Specify different default schemes to use for authenticate, challenge, and forbid actions.
 - Combine multiple schemes into one using [policy schemes](https://github.com/lamkhai/asp.net-core-5/wiki/Policy-Schemes).
+
+### 4.2. Authentication Handler
+
+- Is a type that implements the behavior of a scheme.
+- Is derived from `IAuthenticationHandler` or `AuthenticationHandler<TOptions>`.
+- Has the primary responsibility to authenticate users.
+
+Based on the authentication scheme's configuration and the incoming request context, authentication handlers:
+- Construct `AuthenticationTicket` objects representing the user's identity if authentication is successful.
+- Return 'no result' or 'failure' if authentication is unsuccessful.
+- Have methods for challenge and forbid actions for when users attempt to access resources:
+  - They're unauthorized to access (forbid).
+  - When they're unauthenticated (challenge).
