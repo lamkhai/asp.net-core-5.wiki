@@ -13,6 +13,6 @@
 - #### 1.4. Secrets Management:
 
   - ##### [1.4.1. Safe storage of app secrets in development](https://github.com/lamkhai/asp.net-core-5/wiki/Safe-storage-of-app-secrets-in-development)
-  - ##### 1.4.2.
+  - ##### [1.4.2. XSRF/CSRF Prevention](https://github.com/lamkhai/asp.net-core-5/wiki/XSRF-CSRF-Prevention)
 
 - #### [1.5. Enforce HTTPS](https://github.com/lamkhai/asp.net-core-5/wiki/Enforce-HTTPS)
