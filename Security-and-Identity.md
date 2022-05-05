@@ -45,5 +45,5 @@ If they match, users authenticate successfully, and can then perform actions tha
 ASP.NET Core and EF contain features that help you secure your apps and prevent security breaches. The following list of links takes you to documentation detailing techniques to avoid the most common security vulnerabilities in web apps:
 - [Cross-Site Scripting (XSS) attacks](https://github.com/lamkhai/asp.net-core-5/wiki/Cross-Site-Scripting-(XSS)-attacks)
 - `SQL injection attacks`
-- `Cross-Site Request Forgery (XSRF/CSRF) attacks`
+- [Cross-Site Request Forgery (XSRF/CSRF) attacks](https://github.com/lamkhai/asp.net-core-5/wiki/XSRF-CSRF-Prevention)
 - `Open redirect attacks`
