@@ -12,3 +12,5 @@
   - ### [1.4.2. XSRF/CSRF Prevention](https://github.com/lamkhai/asp.net-core-5/wiki/XSRF-CSRF-Prevention)
 
 - ## [1.5. Enforce HTTPS](https://github.com/lamkhai/asp.net-core-5/wiki/Enforce-HTTPS)
+
+- ## [1.6. Enable Cross-Origin Requests (CORS)](https://github.com/lamkhai/asp.net-core-5/wiki/Enable-Cross-Origin-Requests-(CORS))
