@@ -12,6 +12,7 @@
   - [Authenticate](#44-authenticate)
   - [Challenge](#45-challenge)
   - [Forbid](#46-forbid)
+- [Authentication Providers per Tenant](#5-authentication-providers-per-tenant)
 
 ## 1. Overview
 
@@ -116,3 +117,11 @@ A forbid action can let the user know:
 See the following links for differences between challenge and forbid:
 - [Challenge and forbid with an operational resource handler.](https://github.com/lamkhai/asp.net-core-5/wiki/Resource-based-Authorization#challenge-and-forbid-with-an-operational-resource-handler)
 - [Differences between challenge and forbid](https://github.com/lamkhai/asp.net-core-5/wiki/Create-a-Web-App-with-Authorization#differences-between-challenge-and-forbid).
+
+## 5. Authentication Providers per Tenant
+
+ASP.NET Core framework doesn't have a built-in solution for multi-tenant authentication. While it's possible for customers to write one, using the built-in features, we recommend customers to look into [Orchard Core Git](https://github.com/OrchardCMS/OrchardCore) for this purpose.
+
+[Orchard Core](https://github.com/lamkhai/asp.net-core-5/wiki#orchard-core) is:
+- An open-source modular and multi-tenant app framework built with ASP.NET Core.
+- A content management system (CMS) built on top of that app framework.
