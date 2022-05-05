@@ -15,7 +15,7 @@ These security features allow you to build robust and secure ASP.NET Core apps.
 ## Table of Contents
 
 - [Security features](#security-features)
-- [Authentication vs. Authorization](#authentication-vs.-authorization)
+- [Authentication vs. Authorization](#authentication-vs-authorization)
 - [Common Vulnerabilities in software](#common-vulnerabilities-in-software)
 
 ### Security features
