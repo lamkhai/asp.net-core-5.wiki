@@ -8,6 +8,7 @@
 - [Authentication Concepts](#4-authentication-concepts)
   - [Authentication Scheme](#41-authentication-scheme)
   - [Authentication Handler](#42-authentication-handler)
+  - [`RemoteAuthenticationHandler<TOptions>` vs `AuthenticationHandler<TOptions>`](#43-remoteauthenticationhandlertoptions-vs-authenticationhandlertoptions)
 
 ## 1. Overview
 
@@ -77,3 +78,9 @@ Based on the authentication scheme's configuration and the incoming request cont
 - Have methods for challenge and forbid actions for when users attempt to access resources:
   - They're unauthorized to access (forbid).
   - When they're unauthenticated (challenge).
+
+### 4.3. `RemoteAuthenticationHandler<TOptions>` vs `AuthenticationHandler<TOptions>`
+
+`RemoteAuthenticationHandler<TOptions>` is the class for authentication that requires a remote authentication step. When the remote authentication step is finished, the handler calls back to the `CallbackPath` set by the handler. The handler finishes the authentication step using the information passed to the `HandleRemoteAuthenticateAsync` callback path. [OAuth 2.0](https://github.com/lamkhai/asp.net-core-5/wiki#oauth-20) and [OIDC](https://github.com/lamkhai/asp.net-core-5/wiki#oidc) both use this pattern. JWT and cookies don't since they can directly use the bearer header and cookie to authenticate. The remotely hosted provider in this case:
+- Is the authentication provider.
+- Examples include [Google](https://github.com/lamkhai/asp.net-core-5/wiki/Google-Authentication), [Facebook](https://github.com/lamkhai/asp.net-core-5/wiki/Facebook-Authentication), [Microsoft](https://github.com/lamkhai/asp.net-core-5/wiki/Microsoft-Authentication), [Twitter](https://github.com/lamkhai/asp.net-core-5/wiki/Twitter-Authentication), and any other OIDC provider that handles authenticating users using the handlers mechanism.
