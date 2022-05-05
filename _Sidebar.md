@@ -4,6 +4,8 @@
 
 - ## [1.2. Authorization](https://github.com/lamkhai/asp.net-core-5/wiki/Authorization)
 
+  - ### [1.2.1. Limit Identity by Scheme](https://github.com/lamkhai/asp.net-core-5/wiki/Limit-Identity-by-Scheme)
+
 - ## [1.3. Data Protection](https://github.com/lamkhai/asp.net-core-5/wiki/Data-Protection)
 
 - ## 1.4. Secrets Management:
