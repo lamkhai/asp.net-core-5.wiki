@@ -1,14 +1,14 @@
 # ASP.NET Core security topics
 
 ASP.NET Core enables developers to configure and manage security. The following list provides links to security topics:
-- Authentication *
-- Authorization *
-- Data protection *
-- HTTPS enforcement *
-- Safe storage of app secrets in development *
-- XSRF/CSRF prevention *
-- Cross Origin Resource Sharing (CORS) *
-- Cross-Site Scripting (XSS) attacks *
+- `Authentication`
+- `Authorization`
+- `Data protection`
+- `HTTPS enforcement`
+- `Safe storage of app secrets in development`
+- `XSRF/CSRF prevention`
+- `Cross Origin Resource Sharing (CORS)`
+- `Cross-Site Scripting (XSS) attacks`
 
 These security features allow you to build robust and secure ASP.NET Core apps.
 
@@ -43,9 +43,7 @@ If they match, users authenticate successfully, and can then perform actions tha
 ### Common Vulnerabilities in software
 
 ASP.NET Core and EF contain features that help you secure your apps and prevent security breaches. The following list of links takes you to documentation detailing techniques to avoid the most common security vulnerabilities in web apps:
-- Cross-Site Scripting (XSS) attacks *
-- SQL injection attacks *
-- Cross-Site Request Forgery (XSRF/CSRF) attacks *
-- Open redirect attacks *
-
-*in doing research...
+- `Cross-Site Scripting (XSS) attacks`
+- `SQL injection attacks`
+- `Cross-Site Request Forgery (XSRF/CSRF) attacks`
+- `Open redirect attacks`
