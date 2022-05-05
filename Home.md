@@ -46,6 +46,7 @@ Many thanks.
     - [ASP.NET Core Identity](https://docs.microsoft.com/vi-vn/aspnet/core/security/authentication/identity)
     - [AuthenticationBuilder.AddScheme](https://docs.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.authentication.authenticationbuilder.addscheme)
     - [AuthenticationHandler<TOptions>]https://docs.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.authentication.authenticationhandler-1)
+    - [AuthenticateAsync](https://docs.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.authentication.authenticationhttpcontextextensions.authenticateasync)
     - [AuthenticateResult](https://docs.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.authentication.authenticateresult)
     - [AuthenticationTicket](https://docs.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.authentication.authenticationticket)
     - [ClaimsPrincipal](https://docs.microsoft.com/en-us/dotnet/api/system.security.claims.claimsprincipal)
