@@ -13,4 +13,4 @@
 
 - ## [1.5. Enforce HTTPS](https://github.com/lamkhai/asp.net-core-5/wiki/Enforce-HTTPS)
 
-- ## [1.6. Enable Cross-Origin Requests (CORS)](https://github.com/lamkhai/asp.net-core-5/wiki/Enable-Cross-Origin-Requests-(CORS))
+- ## [1.6. Cross Origin Resource Sharing (CORS)](https://github.com/lamkhai/asp.net-core-5/wiki/Enable-Cross-Origin-Requests-(CORS))
