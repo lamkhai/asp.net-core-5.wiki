@@ -18,3 +18,7 @@ Many thanks.
   - #### [Enforce HTTPS](https://github.com/lamkhai/asp.net-core-5/wiki/Enforce-HTTPS)
   - #### [Cross-Site Scripting (XSS) attacks](https://github.com/lamkhai/asp.net-core-5/wiki/Cross-Site-Scripting-(XSS)-attacks)
   - #### [Cross Origin Resource Sharing (CORS)](https://github.com/lamkhai/asp.net-core-5/wiki/Enable-Cross-Origin-Requests-(CORS))
+
+# In doing research
+
+[SQL injection attacks](https://github.com/lamkhai/asp.net-core-5/wiki/Security-and-Identity)
