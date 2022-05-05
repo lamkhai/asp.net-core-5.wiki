@@ -7,3 +7,5 @@
 #### [1.1. Authentication](https://github.com/lamkhai/asp.net-core-5/wiki/Authentication)
 
 #### [1.2. Authorization](https://github.com/lamkhai/asp.net-core-5/wiki/Authorization)
+
+#### [1.3. Data Protection](https://github.com/lamkhai/asp.net-core-5/wiki/Data-Protection)
