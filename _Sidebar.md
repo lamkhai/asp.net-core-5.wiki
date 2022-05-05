@@ -9,3 +9,5 @@
 #### [1.2. Authorization](https://github.com/lamkhai/asp.net-core-5/wiki/Authorization)
 
 #### [1.3. Data Protection](https://github.com/lamkhai/asp.net-core-5/wiki/Data-Protection)
+
+#### [1.4. Enforce HTTPS](https://github.com/lamkhai/asp.net-core-5/wiki/Enforce-HTTPS)
