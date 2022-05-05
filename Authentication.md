@@ -11,6 +11,7 @@
   - [`RemoteAuthenticationHandler<TOptions>` vs `AuthenticationHandler<TOptions>`](#43-remoteauthenticationhandlertoptions-vs-authenticationhandlertoptions)
   - [Authenticate](#44-authenticate)
   - [Challenge](#45-challenge)
+  - [Forbid](#46-forbid)
 
 ## 1. Overview
 
@@ -100,3 +101,18 @@ An authentication challenge is invoked by Authorization when an unauthenticated 
 - A JWT bearer scheme returning a 401 result with a `www-authenticate: bearer` header.
 
 A challenge action should let the user know what authentication mechanism to use to access the requested resource.
+
+### 4.6. Forbid
+
+An authentication scheme's forbid action is called by Authorization when an authenticated user attempts to access a resource they're not permitted to access. See `ForbidAsync`. Authentication forbid examples include:
+- A cookie authentication scheme redirecting the user to a page indicating access was forbidden.
+- A JWT bearer scheme returning a 403 result.
+- A custom authentication scheme redirecting to a page where the user can request access to the resource.
+
+A forbid action can let the user know:
+- They're authenticated.
+- They're not permitted to access the requested resource.
+
+See the following links for differences between challenge and forbid:
+- [Challenge and forbid with an operational resource handler.](https://github.com/lamkhai/asp.net-core-5/wiki/Resource-based-Authorization#challenge-and-forbid-with-an-operational-resource-handler)
+- [Differences between challenge and forbid](https://github.com/lamkhai/asp.net-core-5/wiki/Create-a-Web-App-with-Authorization#differences-between-challenge-and-forbid).
