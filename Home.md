@@ -13,14 +13,22 @@ Many thanks.
   - #### [Authorization](https://github.com/lamkhai/asp.net-core-5/wiki/Authorization)
   - #### [Data Protection](https://github.com/lamkhai/asp.net-core-5/wiki/Data-Protection)
   - #### Secrets Management:
-    - #### [Safe storage of app secrets in development](https://github.com/lamkhai/asp.net-core-5/wiki/Safe-storage-of-app-secrets-in-development)
+    - #### [Safe Storage of App Secrets in Development](https://github.com/lamkhai/asp.net-core-5/wiki/Safe-Storage-of-App-Secrets-in-Development)
   - #### [Enforce HTTPS](https://github.com/lamkhai/asp.net-core-5/wiki/Enforce-HTTPS)
   - #### [XSRF/CSRF Prevention](https://github.com/lamkhai/asp.net-core-5/wiki/XSRF-CSRF-Prevention)
-  - #### [Open redirect attacks](https://github.com/lamkhai/asp.net-core-5/wiki/Open-redirect-attacks)
-  - #### [Cross-Site Scripting (XSS) attacks](https://github.com/lamkhai/asp.net-core-5/wiki/Cross-Site-Scripting-(XSS)-attacks)
+  - #### [Open Redirect Attacks](https://github.com/lamkhai/asp.net-core-5/wiki/Open-Redirect-Attacks)
+  - #### [Cross-Site Scripting (XSS) Attacks](https://github.com/lamkhai/asp.net-core-5/wiki/Cross-Site-Scripting-(XSS)-Attacks)
   - #### [Cross Origin Resource Sharing (CORS)](https://github.com/lamkhai/asp.net-core-5/wiki/Enable-Cross-Origin-Requests-(CORS))
 
 # In doing research
 
-- ## [Security and Identity](https://github.com/lamkhai/asp.net-core-5/wiki/Security-and-Identity)
+- ## [Security and Identity:](https://github.com/lamkhai/asp.net-core-5/wiki/Security-and-Identity)
   - [SQL injection attacks](https://docs.microsoft.com/en-us/ef/core/querying/raw-sql)
+  - ### [Authentication:](https://github.com/lamkhai/asp.net-core-5/wiki/Authentication)
+    - [AddAuthentication](https://docs.microsoft.com/en-us/dotnet/api/microsoft.extensions.dependencyinjection.authenticationservicecollectionextensions.addauthentication)
+    - [AddCookie](https://docs.microsoft.com/en-us/dotnet/api/microsoft.extensions.dependencyinjection.cookieextensions.addcookie)
+    - [AddJwtBearer](https://docs.microsoft.com/en-us/dotnet/api/microsoft.extensions.dependencyinjection.jwtbearerextensions.addjwtbearer)
+    - [AuthenticationBuilder.AddScheme](https://docs.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.authentication.authenticationbuilder.addscheme)
+    - [IAuthenticationService](https://docs.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.authentication.iauthenticationservice)
+    - [JwtBearerDefaults.AuthenticationScheme](https://docs.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.authentication.jwtbearer.jwtbearerdefaults.authenticationscheme)
+    - [Middleware](https://docs.microsoft.com/vi-vn/aspnet/core/fundamentals/middleware)
