@@ -21,4 +21,5 @@ Many thanks.
 
 # In doing research
 
-[SQL injection attacks](https://github.com/lamkhai/asp.net-core-5/wiki/Security-and-Identity)
+- ## [Security and Identity](https://github.com/lamkhai/asp.net-core-5/wiki/Security-and-Identity)
+  - [SQL injection attacks](https://docs.microsoft.com/en-us/ef/core/querying/raw-sql)
