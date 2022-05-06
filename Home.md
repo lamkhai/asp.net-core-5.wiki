@@ -12,6 +12,7 @@ Many thanks.
 
   - #### [Authentication](https://github.com/lamkhai/asp.net-core-5/wiki/Authentication)
     - #### [Introduction to Identity](https://github.com/lamkhai/asp.net-core-5/wiki/Introduction-to-Identity)
+    - #### [Scaffold Identity](https://github.com/lamkhai/asp.net-core-5/wiki/Scaffold-Identity)
     - #### [External Provider Authentications](https://github.com/lamkhai/asp.net-core-5/wiki/External-Provider-Authentications)
       - #### [Google Authentication](https://github.com/lamkhai/asp.net-core-5/wiki/Google-Authentication)
       - #### [Facebook Authentication](https://github.com/lamkhai/asp.net-core-5/wiki/Facebook-Authentication)
