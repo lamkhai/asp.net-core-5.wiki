@@ -3,12 +3,13 @@
 - ## [1.1. Authentication](https://github.com/lamkhai/asp.net-core-5/wiki/Authentication)
 
   - ### [1.1.1. Introduction to Identity](https://github.com/lamkhai/asp.net-core-5/wiki/Introduction-to-Identity)
-  - ### [1.1.2. External Provider Authentications](https://github.com/lamkhai/asp.net-core-5/wiki/External-Provider-Authentications)
-    - #### [1.1.2.1. Google Authentication](https://github.com/lamkhai/asp.net-core-5/wiki/Google-Authentication)
-    - #### [1.1.2.2. Facebook Authentication](https://github.com/lamkhai/asp.net-core-5/wiki/Facebook-Authentication)
-    - #### [1.1.2.3. Microsoft Authentication](https://github.com/lamkhai/asp.net-core-5/wiki/Microsoft-Authentication)
-    - #### [1.1.2.4. Twitter Authentication](https://github.com/lamkhai/asp.net-core-5/wiki/Twitter-Authentication)
-  - ### [1.1.3. Policy Schemes](https://github.com/lamkhai/asp.net-core-5/wiki/Policy-Schemes)
+  - ### [1.1.2. Scaffold Identity](https://github.com/lamkhai/asp.net-core-5/wiki/Scaffold-Identity)
+  - ### [1.1.3. External Provider Authentications](https://github.com/lamkhai/asp.net-core-5/wiki/External-Provider-Authentications)
+    - #### [1.1.3.1. Google Authentication](https://github.com/lamkhai/asp.net-core-5/wiki/Google-Authentication)
+    - #### [1.1.3.2. Facebook Authentication](https://github.com/lamkhai/asp.net-core-5/wiki/Facebook-Authentication)
+    - #### [1.1.3.3. Microsoft Authentication](https://github.com/lamkhai/asp.net-core-5/wiki/Microsoft-Authentication)
+    - #### [1.1.3.4. Twitter Authentication](https://github.com/lamkhai/asp.net-core-5/wiki/Twitter-Authentication)
+  - ### [1.1.4. Policy Schemes](https://github.com/lamkhai/asp.net-core-5/wiki/Policy-Schemes)
 
 - ## [1.2. Authorization](https://github.com/lamkhai/asp.net-core-5/wiki/Authorization)
 
