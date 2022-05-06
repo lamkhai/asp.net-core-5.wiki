@@ -42,6 +42,9 @@ Many thanks.
 - ## [OIDC](https://openid.net/connect)
 - ## [Orchard Core](https://www.orchardcore.net)
 
+- ## Git
+  - [Identity](https://github.com/dotnet/AspNetCore/tree/main/src/Identity)
+
 - ## [Security and Identity:](https://github.com/lamkhai/asp.net-core-5/wiki/Security-and-Identity)
   - [SQL injection attacks](https://docs.microsoft.com/en-us/ef/core/querying/raw-sql)
   - ### [Authentication:](https://github.com/lamkhai/asp.net-core-5/wiki/Authentication)
