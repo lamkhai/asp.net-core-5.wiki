@@ -38,6 +38,7 @@ Many thanks.
 
 # In doing research
 
+- ## [Microsoft identity platform](https://docs.microsoft.com/en-us/azure/active-directory/develop/)
 - ## [OAuth 2.0](https://oauth.net/2)
 - ## [OIDC](https://openid.net/connect)
 - ## [Orchard Core](https://www.orchardcore.net)
