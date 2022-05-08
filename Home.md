@@ -38,6 +38,7 @@ Many thanks.
 
 # In doing research
 
+- ## [IdentityServer4](https://duendesoftware.com/)
 - ## [Microsoft identity platform](https://docs.microsoft.com/en-us/azure/active-directory/develop/)
 - ## [OAuth 2.0](https://oauth.net/2)
 - ## [OIDC](https://openid.net/connect)
@@ -58,6 +59,8 @@ Many thanks.
     - [AuthenticateAsync](https://docs.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.authentication.authenticationhttpcontextextensions.authenticateasync)
     - [AuthenticateResult](https://docs.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.authentication.authenticateresult)
     - [AuthenticationTicket](https://docs.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.authentication.authenticationticket)
+    - [Azure Active Directory](https://docs.microsoft.com/en-us/azure/api-management/api-management-howto-protect-backend-with-aad)
+    - [Azure Active Directory B2C (Azure AD B2C)](https://docs.microsoft.com/en-us/azure/active-directory-b2c/secure-rest-api?tabs=windows&pivots=b2c-user-flow)
     - [ChallengeAsync](https://docs.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.authentication.authenticationhttpcontextextensions.challengeasync)
     - [ClaimsPrincipal](https://docs.microsoft.com/en-us/dotnet/api/system.security.claims.claimsprincipal)
     - [CookieAuthenticationDefaults.AuthenticationScheme](https://docs.microsoft.com/en-us/dotnet/api/microsoft.aspnetcore.authentication.cookies.cookieauthenticationdefaults.authenticationscheme)
