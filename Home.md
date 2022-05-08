@@ -39,6 +39,7 @@ Many thanks.
 # In doing research
 
 - ## [IdentityServer4](https://duendesoftware.com/)
+  - ### [Documentation](https://docs.identityserver.io/en/latest/index.html)
 - ## [Microsoft identity platform](https://docs.microsoft.com/en-us/azure/active-directory/develop/)
 - ## [OAuth 2.0](https://oauth.net/2)
 - ## [OIDC](https://openid.net/connect)
