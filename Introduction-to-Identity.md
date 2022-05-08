@@ -19,3 +19,14 @@ Identity is typically configured using a SQL Server database to store user names
 [Microsoft identity platform](https://github.com/lamkhai/asp.net-core-5/wiki/Home/_edit#microsoft-identity-platform) is:
 - An evolution of the Azure Active Directory (Azure AD) developer platform.
 - Unrelated to ASP.NET Core Identity.
+
+ASP.NET Core Identity adds UI login functionality to ASP.NET Core web apps. To secure web APIs and SPAs, use one of the following:
+- [Azure Active Directory](https://github.com/lamkhai/asp.net-core-5/wiki#authentication-1)
+- [Azure Active Directory B2C (Azure AD B2C)](https://github.com/lamkhai/asp.net-core-5/wiki#authentication-1)
+- [IdentityServer4](https://github.com/lamkhai/asp.net-core-5/wiki#identityserver4)
+
+IdentityServer4 is an OpenID Connect and OAuth 2.0 framework for ASP.NET Core. IdentityServer4 enables the following security features:
+- Authentication as a Service (AaaS)
+- Single sign-on/off (SSO) over multiple application types
+- Access control for APIs
+- Federation Gateway
