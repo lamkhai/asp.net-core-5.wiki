@@ -25,7 +25,7 @@ ASP.NET Core Identity adds UI login functionality to ASP.NET Core web apps. To s
 - [Azure Active Directory B2C (Azure AD B2C)](https://github.com/lamkhai/asp.net-core-5/wiki#authentication-1)
 - [IdentityServer4](https://github.com/lamkhai/asp.net-core-5/wiki#identityserver4)
 
-IdentityServer4 is an OpenID Connect and OAuth 2.0 framework for ASP.NET Core. IdentityServer4 enables the following security features:
+[IdentityServer4](https://github.com/lamkhai/asp.net-core-5/wiki#documentation-1) is an OpenID Connect and OAuth 2.0 framework for ASP.NET Core. IdentityServer4 enables the following security features:
 - Authentication as a Service (AaaS)
 - Single sign-on/off (SSO) over multiple application types
 - Access control for APIs
