@@ -35,6 +35,8 @@ ASP.NET Core Identity adds UI login functionality to ASP.NET Core web apps. To s
 ## 2. Create a Web app with authentication
 Create an ASP.NET Core Web Application project with Individual Accounts.
 
+[>> Example](https://github.com/lamkhai/asp.net-core-5/commit/dfe7dfa86905c13e57514b654ff842cd6f435c7b)
+
 Then the generated project provides ASP.NET Core Identity as a `Razor Class Library`. The Identity Razor Class Library exposes endpoints with the Identity area:
 - /Identity/Account/Login
 - /Identity/Account/Logout
