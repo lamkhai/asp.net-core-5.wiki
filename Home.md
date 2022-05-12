@@ -51,6 +51,8 @@ Many thanks.
 - ## [Security and Identity:](https://github.com/lamkhai/asp.net-core-5/wiki/Security-and-Identity)
   - [SQL injection attacks](https://docs.microsoft.com/en-us/ef/core/querying/raw-sql)
   - ### [Authentication:](https://github.com/lamkhai/asp.net-core-5/wiki/Authentication)
+    - #### Introduction to Identity:
+      - [Razor Class Library](https://docs.microsoft.com/vi-vn/aspnet/core/razor-pages/ui-class?view=aspnetcore-5.0&tabs=visual-studio)
     - [AddAuthentication](https://docs.microsoft.com/en-us/dotnet/api/microsoft.extensions.dependencyinjection.authenticationservicecollectionextensions.addauthentication)
     - [AddCookie](https://docs.microsoft.com/en-us/dotnet/api/microsoft.extensions.dependencyinjection.cookieextensions.addcookie)
     - [AddJwtBearer](https://docs.microsoft.com/en-us/dotnet/api/microsoft.extensions.dependencyinjection.jwtbearerextensions.addjwtbearer)
