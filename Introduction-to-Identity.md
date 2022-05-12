@@ -1,6 +1,7 @@
 ## Table of Contents
 
 - [Overview](#1-overview)
+- [Create a Web app with authentication](#2-create-a-web-app-with-authentication)
 
 ## 1. Overview
 
@@ -30,3 +31,11 @@ ASP.NET Core Identity adds UI login functionality to ASP.NET Core web apps. To s
 - Single sign-on/off (SSO) over multiple application types
 - Access control for APIs
 - Federation Gateway
+
+## 2. Create a Web app with authentication
+Create an ASP.NET Core Web Application project with Individual Accounts.
+
+Then the generated project provides ASP.NET Core Identity as a `Razor Class Library`. The Identity Razor Class Library exposes endpoints with the Identity area:
+- /Identity/Account/Login
+- /Identity/Account/Logout
+- /Identity/Account/Manage
