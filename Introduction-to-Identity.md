@@ -2,6 +2,8 @@
 
 - [Overview](#1-overview)
 - [Create a Web app with authentication](#2-create-a-web-app-with-authentication)
+  - [Apply migrations](#21-apply-migrations)
+  - [Configure Identity services](#22-configure-identity-services)
 
 ## 1. Overview
 
@@ -33,11 +35,40 @@ ASP.NET Core Identity adds UI login functionality to ASP.NET Core web apps. To s
 - Federation Gateway
 
 ## 2. Create a Web app with authentication
-Create an ASP.NET Core Web Application project with Individual Accounts.
 
+Create an ASP.NET Core Web Application project with Individual Accounts.
 [>> Example](https://github.com/lamkhai/asp.net-core-5/commit/dfe7dfa86905c13e57514b654ff842cd6f435c7b)
 
 Then the generated project provides ASP.NET Core Identity as a `Razor Class Library`. The Identity Razor Class Library exposes endpoints with the Identity area:
 - /Identity/Account/Login
 - /Identity/Account/Logout
 - /Identity/Account/Manage
+
+### 2.1. Apply migrations
+
+Apply the migrations to initialize the database.
+> PM> Update-Database
+
+### 2.2. Configure Identity services
+
+Services are added in `ConfigureServices`. The typical pattern is to call all the `Add{Service}` methods, and then call all the `services.Configure{Service}` methods. [>> Example](https://github.com/lamkhai/asp.net-core-5/commit/7f066e14da348e8fec7043638ef407f058bcccdc)
+
+Identity is enabled by calling `UseAuthentication`. `UseAuthentication` adds authentication `middleware` to the request pipeline.
+
+The template-generated app doesn't use [authorization](https://github.com/lamkhai/asp.net-core-5/wiki/Create-a-Web-App-with-Authorization). `app.UseAuthorization` is included to ensure it's added in the correct order should the app add authorization. `UseRouting`, `UseAuthentication`, `UseAuthorization`, and `UseEndpoints` must be called in the order.
+```c#
+public class Startup
+{
+    public void Configure(IApplicationBuilder app, IWebHostEnvironment env)
+    {
+        app.UseRouting();
+
+        app.UseAuthentication();
+        app.UseAuthorization();
+
+        app.UseEndpoints(endpoints =>
+        {
+        });
+    }
+}
+```
