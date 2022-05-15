@@ -19,6 +19,8 @@ Many thanks.
       - #### [Microsoft Authentication](https://github.com/lamkhai/asp.net-core-5/wiki/Microsoft-Authentication)
       - #### [Twitter Authentication](https://github.com/lamkhai/asp.net-core-5/wiki/Twitter-Authentication)
     - #### [Policy Schemes](https://github.com/lamkhai/asp.net-core-5/wiki/Policy-Schemes)
+    - #### [Account confirmation and password recovery](https://github.com/lamkhai/asp.net-core-5/wiki/Account-confirmation-and-password-recovery)
+    - #### [Enable QR code generation in Identity](https://github.com/lamkhai/asp.net-core-5/wiki/Enable-QR-code-generation-in-Identity)
 
   - #### [Authorization](https://github.com/lamkhai/asp.net-core-5/wiki/Authorization)
     - #### [Create a Web App with Authorization](https://github.com/lamkhai/asp.net-core-5/wiki/Create-a-Web-App-with-Authorization)
